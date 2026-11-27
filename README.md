@@ -8,6 +8,7 @@
   <a href="https://vk.ru/step_x5555x" target="_blank"><img align="center" src="https://img.shields.io/badge/ВКонтакте-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="ВКонтакте" height="28" /></a>
   <a href="https://t.me/x5555x_st" target="_blank"><img align="center" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="28" /></a>
   <a href="https://discord.gg/x5555x" target="_blank"><img align="center" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" height="28" /></a>
+  <a href="mailto:stepangusev641@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="28" /></a>
 </div>
 
 ### <div align="center">Обо мне:</div>
